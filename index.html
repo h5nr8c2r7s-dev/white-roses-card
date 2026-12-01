@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5f1">
+  <meta name="description" content="Небольшая открытка с белыми розами и тёплыми словами.">
+  <title>С добрым утром 🤍</title>
+  <style>
+    :root{--ink:#493e3b;--muted:#827672;--rose:#c9878a;--petal:#fffdfb;--leaf:#82927a;--paper:#fffdfa}
+    *{box-sizing:border-box} body{margin:0;min-height:100svh;color:var(--ink);font-family:Georgia,"Times New Roman",serif;background:radial-gradient(ellipse at 50% 15%,#fff 0,#f8f3ef 50%,#eee8e4 100%);overflow-x:hidden}
+    .page{min-height:100svh;display:grid;place-items:center;padding:28px 16px;position:relative;isolation:isolate}
+    .card{width:min(100%,540px);padding:clamp(28px,7vw,54px) clamp(22px,7vw,56px) 40px;text-align:center;background:rgba(255,253,250,.88);border:1px solid rgba(186,158,147,.28);border-radius:240px 240px 24px 24px;box-shadow:0 24px 80px #6e50451c;position:relative;z-index:2;backdrop-filter:blur(5px)}
+    .eyebrow{font:11px/1.4 Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#a17e75;margin:0 0 13px}
+    h1{font-size:clamp(34px,9vw,54px);font-weight:400;line-height:1.08;margin:0 0 13px;color:#594746}
+    .intro{font-size:17px;line-height:1.7;color:var(--muted);margin:0 auto 22px;max-width:360px}
+    .bouquet{width:min(100%,330px);height:auto;display:block;margin:3px auto 19px;filter:drop-shadow(0 12px 12px #5947461a)}
+    .wishes{font-size:16px;line-height:1.8;margin:0 auto 24px;max-width:355px;color:#655856}
+    button{border:0;border-radius:999px;background:#9d7775;color:#fff;padding:14px 25px;min-height:48px;font:14px Arial,sans-serif;letter-spacing:.04em;box-shadow:0 7px 20px #9d777533;cursor:pointer;transition:transform .2s,background .2s}
+    button:hover{background:#866260;transform:translateY(-2px)}button:focus-visible{outline:3px solid #c9878a;outline-offset:4px}
+    .message{overflow:hidden;max-height:0;opacity:0;transition:max-height .7s ease,opacity .6s ease,margin .6s ease;font-size:19px;line-height:1.75;color:#795956}
+    .message.open{max-height:260px;opacity:1;margin:22px auto 0}.signature{font-size:14px;color:#9b8580;margin-top:11px}
+    .fine{font:11px Arial,sans-serif;letter-spacing:.12em;color:#ad9e98;margin:28px 0 0}
+    .petal{position:fixed;top:-12vh;z-index:1;pointer-events:none;color:#fff;font-size:18px;opacity:.75;animation:fall linear infinite;text-shadow:0 2px 7px #a6817b55}
+    @keyframes fall{0%{transform:translate3d(0,-5vh,0) rotate(0)}100%{transform:translate3d(var(--drift),112vh,0) rotate(480deg)}}
+    @media(max-width:420px){.card{border-radius:180px 180px 22px 22px;padding-top:38px}.intro,.wishes{font-size:15px}.bouquet{width:94%}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="card">
+      <p class="eyebrow">нежное утро для тебя</p>
+      <h1>С добрым утром 🤍</h1>
+      <p class="intro">Пусть утро начнётся спокойно, с улыбки и ощущения, что впереди тебя ждёт что-то хорошее.</p>
+      <svg class="bouquet" viewBox="0 0 360 270" role="img" aria-label="Букет белых роз">
+        <path d="M164 129C153 176 140 211 120 248M177 130c-3 45 0 81 5 119M192 127c15 49 32 85 55 121M146 154c-31 31-47 59-55 87M205 155c35 22 58 50 73 82" fill="none" stroke="#82927a" stroke-width="5" stroke-linecap="round"/>
+        <path d="M128 193c-34-25-54-11-48 9 15 14 33 12 48-9m54 3c20-34 43-30 42-10-8 19-24 23-42 10m38-4c29-24 49-10 42 8-14 14-29 11-42-8m-91 2c-24-24-43-13-37 5 12 13 26 11 37-5" fill="#82927a" stroke="#6e8068" stroke-width="2"/>
+        <path d="M94 234q87 29 173 0l-18 22q-69 18-136 0z" fill="#d9c4bb" opacity=".88"/><path d="M111 236q67 19 138 0" fill="none" stroke="#fff8f2" stroke-width="3"/>
+        <g fill="#fffdf9" stroke="#e8dcd5" stroke-width="1.5">
+          <ellipse cx="116" cy="100" rx="24" ry="34"/><ellipse cx="142" cy="73" rx="25" ry="34"/><ellipse cx="181" cy="63" rx="27" ry="35"/><ellipse cx="222" cy="76" rx="25" ry="34"/><ellipse cx="247" cy="107" rx="24" ry="32"/><ellipse cx="158" cy="112" rx="27" ry="35"/><ellipse cx="205" cy="112" rx="27" ry="35"/>
+        </g>
+        <g fill="#f5e8e2" stroke="#e5d4ce" stroke-width="1.3"><circle cx="116" cy="91" r="13"/><circle cx="143" cy="66" r="13"/><circle cx="181" cy="56" r="14"/><circle cx="222" cy="69" r="13"/><circle cx="247" cy="99" r="12"/><circle cx="158" cy="104" r="14"/><circle cx="205" cy="104" r="14"/></g>
+        <g fill="none" stroke="#cfb4ab" stroke-width="2"><path d="M109 92q7-12 14 0t-7 10q-10-2-2-10m22-25q8-12 15 0t-7 10q-10-2-2-10m37-10q9-13 16 0t-8 11q-11-2-2-11m35 12q8-12 15 0t-7 10q-10-2-2-10m18 28q8-11 14 0t-7 9q-9-2-2-9m-95 7q8-12 16 0t-8 10q-10-2-2-10m47 0q8-12 16 0t-8 10q-10-2-2-10"/></g>
+        <g fill="#fff" opacity=".8"><circle cx="92" cy="69" r="3"/><circle cx="269" cy="62" r="2"/><circle cx="275" cy="132" r="3"/><circle cx="97" cy="137" r="2"/></g>
+      </svg>
+      <p class="wishes">Желаю тебе лёгкого дня, приятных новостей, чашечки чего-нибудь вкусного и множества поводов улыбнуться. Пусть всё сегодня складывается именно так, как тебе хочется.</p>
+      <button id="reveal" type="button" aria-expanded="false" aria-controls="personal">Открыть послание</button>
+      <div class="message" id="personal" aria-live="polite">
+        <div>Надеюсь, это маленькое послание сделает твоё утро чуточку теплее. Ты заслуживаешь самого прекрасного дня. Думаю о тебе 🤍</div>
+        <div class="signature">С теплом, от человека, который думает о тебе</div>
+      </div>
+      <p class="fine">СОЗДАНО С ТЕПЛОМ</p>
+    </article>
+  </main>
+  <script>
+    const button=document.querySelector('#reveal');
+    const message=document.querySelector('#personal');
+    button.addEventListener('click',()=>{const open=message.classList.toggle('open');button.setAttribute('aria-expanded',String(open));button.textContent=open?'Спрятать послание':'Открыть послание'});
+    const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(!reduced){for(let i=0;i<16;i++){const petal=document.createElement('span');petal.className='petal';petal.textContent=i%3===0?'❀':'❀';petal.style.left=Math.random()*100+'vw';petal.style.fontSize=(12+Math.random()*13)+'px';petal.style.animationDuration=(12+Math.random()*16)+'s';petal.style.animationDelay=(-Math.random()*25)+'s';petal.style.setProperty('--drift',(Math.random()*160-80)+'px');document.body.append(petal)}}
+  </script>
+</body>
+</html>
+
